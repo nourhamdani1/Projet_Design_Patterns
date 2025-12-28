@@ -1,0 +1,1 @@
+public interface GameState { void handle(); }

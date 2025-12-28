@@ -1,0 +1,1 @@
+public class EnemyFactory { public static Enemy createEnemy(){ return new Enemy(); }}

@@ -1,0 +1,1 @@
+public class GameOverState implements GameState { public void handle() {} }

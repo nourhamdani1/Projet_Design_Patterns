@@ -1,0 +1,1 @@
+public class SpeedBoost extends PowerUpDecorator {}

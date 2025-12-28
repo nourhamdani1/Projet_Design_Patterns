@@ -1,0 +1,1 @@
+public class MenuState implements GameState { public void handle() {} }
